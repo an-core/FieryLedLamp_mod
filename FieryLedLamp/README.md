@@ -1,6 +1,9 @@
 <p align="center">
 <img width="1103" height="601" alt="Constants" src="https://github.com/user-attachments/assets/da452534-aa31-4e02-b91d-555f5a735518" />
 </p>
+<p align="center">
+<img width="1109" height="612" alt="ModuleConfig" src="https://github.com/user-attachments/assets/3bae412e-e6ef-4aa7-bff5-97e86930bd2b" />
+</p>
 <p align="center">WEB</p>
 <p align="center">
 <img width="266" height="698" alt="menu" src="https://github.com/user-attachments/assets/83a0fd6e-4b8a-434f-bc16-f3d9d32ed26a" />
