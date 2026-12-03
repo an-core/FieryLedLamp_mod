@@ -1,5 +1,5 @@
 <p align="center">
-<img width="798" height="615" alt="Constants" src="https://github.com/user-attachments/assets/75624d88-df3b-47c5-a2f3-69061c46c042" />
+<img width="1103" height="601" alt="Constants" src="https://github.com/user-attachments/assets/da452534-aa31-4e02-b91d-555f5a735518" />
 </p>
 <p align="center">WEB</p>
 <p align="center">
