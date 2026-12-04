@@ -1,8 +1,8 @@
 <p align="center">Constants</p>
-<img width="1103" height="601" alt="Constants" src="https://github.com/user-attachments/assets/da452534-aa31-4e02-b91d-555f5a735518" />
+<img width="1101" height="620" alt="Constants" src="https://github.com/user-attachments/assets/1e3ccf68-ce93-461d-9dd4-64cbb2ce8c5d" />
 </p>
 <p align="center">ModuleConfig</p>
-<img width="1109" height="612" alt="ModuleConfig" src="https://github.com/user-attachments/assets/3bae412e-e6ef-4aa7-bff5-97e86930bd2b" />
+<img width="1111" height="612" alt="ModuleConfig" src="https://github.com/user-attachments/assets/2234e51c-6797-4dcb-b786-a44f96908f64" />
 </p>
 <p align="center">WEB</p>
 <p align="center">
