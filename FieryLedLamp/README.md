@@ -1,5 +1,5 @@
 <p align="center">Constants</p>
-<img width="1101" height="616" alt="Constants" src="https://github.com/user-attachments/assets/f9971299-e8f0-4277-891c-c16dcdcffd06" />
+<img width="1101" height="614" alt="Constants" src="https://github.com/user-attachments/assets/04005ba4-d3f1-4d70-8a36-10d7a9cf84f2" />
 </p>
 <p align="center">ModuleConfig</p>
 <img width="1111" height="612" alt="ModuleConfig" src="https://github.com/user-attachments/assets/2234e51c-6797-4dcb-b786-a44f96908f64" />
