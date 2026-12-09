@@ -2,7 +2,7 @@
 <img width="1098" height="620" alt="Constants" src="https://github.com/user-attachments/assets/c240999e-a38b-48c5-85f2-418f4135d9b2" />
 </p>
 <p align="center">ModuleConfig</p>
-<img width="1111" height="612" alt="ModuleConfig" src="https://github.com/user-attachments/assets/2234e51c-6797-4dcb-b786-a44f96908f64" />
+<img width="1110" height="604" alt="ModuleConfig" src="https://github.com/user-attachments/assets/1bbaff1e-d18b-4790-9025-9ac3f790f181" />
 </p>
 <p align="center">WEB</p>
 <p align="center">
