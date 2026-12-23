@@ -2,7 +2,7 @@
 
 <p align="center">Информация по бинарникам модифицированной прошивки</p>
 <p align="center">
-<img width="576" height="629" alt="esp32s3" src="https://github.com/user-attachments/assets/9cd6f12f-2bde-4d43-baa9-48c88ef4dc3e" />
+<img width="581" height="629" alt="esp32s3" src="https://github.com/user-attachments/assets/536c4058-22ff-4065-9879-b4ea5a14e112" />
 </p>
 <p align="center">
 <img width="754" height="587" alt="esp32" src="https://github.com/user-attachments/assets/120ff870-6ef9-443e-8868-16651d7db127" />
